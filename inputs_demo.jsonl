@@ -1,0 +1,3 @@
+{"email_id": "demo_001.eml", "sender": "lecturer@cityu.edu.hk", "date": "2026-11-03 09:15", "subject": "GE2340 Phase 2 report", "clean_body": "Dear students, the Phase 2 report must be submitted on Canvas by 23:59 on 28 November. Late submissions lose 10% per day."}
+{"email_id": "demo_002.eml", "sender": "notifications@instructure.com", "date": "2026-11-04 18:02", "subject": "Grade posted: Quiz 2", "clean_body": "Your grade for Quiz 2 in CS1302 has been posted. You can request a regrade until 10 November 17:00."}
+{"email_id": "demo_003.eml", "sender": "[STUDENT_EMAIL]", "date": "2026-11-05 21:40", "subject": "Meeting tomorrow?", "clean_body": "Hi [NAME], can we meet tomorrow at 2pm in the library to split the slides? Let me know."}

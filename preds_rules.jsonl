@@ -1,0 +1,3 @@
+{"email_id": "demo_001.eml", "category": "action_deadline", "sub_group": null, "sender": "", "course": {"code": null, "name": null}, "items": [{"title": "Phase 2 report", "summary": "Submit the Phase 2 report on Canvas.", "action_required": "Submit report on Canvas", "deadline_text": "by 23:59 on 28 November", "deadline_resolved": "2026-11-28 23:59", "evidence": "submitted on Canvas by 23:59", "link": null}], "urgency": "neutral"}
+{"email_id": "demo_002.eml", "category": "action_deadline", "sub_group": null, "sender": "", "course": {"code": null, "name": null}, "items": [], "urgency": "neutral"}
+{"email_id": "demo_003.eml", "category": "other", "sub_group": null, "sender": "", "course": {"code": null, "name": null}, "items": [], "urgency": "neutral"}
