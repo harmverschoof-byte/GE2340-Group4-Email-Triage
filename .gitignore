@@ -1,6 +1,6 @@
-data/
+﻿data/
 results/
-*.eml
-*.msg
-*.zip
+*.jsonl
+*.csv
+.vscode/
 __pycache__/
