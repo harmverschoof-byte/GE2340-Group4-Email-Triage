@@ -1,0 +1,2 @@
+beautifulsoup4
+# optional, for text inside pictures (--ocr easyocr): pip install easyocr

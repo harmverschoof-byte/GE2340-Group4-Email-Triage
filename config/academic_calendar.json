@@ -1,0 +1,8 @@
+{
+  "_comment": "CityU 2026/27 Semester A teaching weeks. week1_monday is derived from the midterm being on Week 7 Monday = 2026-10-12, so Week 1 Monday = 2026-08-31. VERIFY against the official CityU academic calendar before annotating. 'end of week N' is interpreted as the Friday of that week (change end_of_week_day if your group agrees on Sunday).",
+  "semester": "2026/27 Semester A",
+  "week1_monday": "2026-08-31",
+  "num_weeks": 13,
+  "end_of_week_day": "friday",
+  "default_deadline_time": "23:59"
+}

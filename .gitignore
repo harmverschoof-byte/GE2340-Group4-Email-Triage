@@ -1,0 +1,6 @@
+data/
+results/
+*.eml
+*.msg
+*.zip
+__pycache__/
