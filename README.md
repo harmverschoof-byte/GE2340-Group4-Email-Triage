@@ -18,6 +18,7 @@ only used inside the group, as agreed in our consent log.
 | `src/dates.py`, `config/academic_calendar.json` | Finds and resolves dates ("tomorrow", "end of week 8") |
 | `src/approach_a_rules.py` | Approach A: rules + date parsing |
 | `src/approach_b_tfidf.py` | Approach B: TF-IDF + logistic regression |
+| `notebooks/qwen_prompt_and_lora.ipynb` | Approaches C and D: Qwen2.5-3B with LoRA fine-tuning and with few-shot prompting (Google Colab, T4 GPU) |
 | `eval/` | Agreement (kappa), dataset statistics, majority baseline, evaluation and robustness scoring |
 
 ## Run
@@ -30,6 +31,7 @@ python src/approach_a_rules.py --inputs <inputs.jsonl> --out results/preds_rules
 python src/approach_b_tfidf.py --inputs <inputs.jsonl> --out results/preds_tfidf.jsonl
 python eval/evaluate.py --gold <gold.jsonl> --pred results/preds_*.jsonl
 ```
+
 ## Evaluation, app and figures (Role 3)
 
 | Folder / file | What it does |
