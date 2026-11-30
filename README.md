@@ -41,6 +41,7 @@ python eval/evaluate.py --gold <gold.jsonl> --pred results/preds_*.jsonl
 | `eval/make_figures.py`, `eval/render_figures.js` | Charts for the report and slides (PNG in `figures/`) |
 | `robustness/` | 15 synthetic trap emails (prompt injection, phishing, tricky dates, …) with gold labels |
 | `app/app.py` | Streamlit prototype: one card per to-do, most urgent first, with the evidence sentence |
+| `app_demo.mp4` | Short screen recording of the app |
 | `examples/` | 3 fake emails to try the app without real data |
 
 Try the app with the fake examples:
